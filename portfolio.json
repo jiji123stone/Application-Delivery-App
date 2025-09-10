@@ -1,0 +1,7 @@
+{
+  "title": "Application Delivery App",
+  "description": "Application de livraison permettant aux utilisateurs de commander des repas/produits en ligne avec suivi en temps réel, gestion des commandes et interface intuitive.",
+  "technologies": ["React", "PHP", "MySQL", "Bootstrap"],
+  "videoEmbedUrl": "https://www.youtube.com/embed/6Ej9TreSPxg",
+  "liveUrl": "https://www.monsite.com/delivery-demo"
+}
